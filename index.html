@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Video Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="center-wrapper">
+    <div class="card">
+        <div class="insta-header">**** CONVERTER</div>
+
+        <input type="file" id="upload" accept="video/*"><br><br>
+
+        <button id="convertBtn" style="display:none;">Convert</button>
+        <button id="playPauseBtn" style="display:none;">Play</button>
+
+        <div id="errorBox"></div>
+
+        <div id="progressContainer" style="display:none;">
+            <div id="progressBar"></div>
+        </div>
+
+        <a id="madeBy" href="https://instagram.com/dxn5e" target="_blank">
+            Made by DXN5E
+        </a>
+    </div>
+</div>
+
+<pre id="ascii"></pre>
+
+<video id="video" controls></video>
+
+<canvas id="canvas" style="display:none;"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>

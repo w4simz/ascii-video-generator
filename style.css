@@ -1,0 +1,108 @@
+body {
+    background: #000;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    height: 100vh;
+}
+
+.center-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+}
+
+.card {
+    background: #111;
+    width: 90%;
+    max-width: 380px;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(255, 0, 150, 0.3);
+}
+
+.insta-header {
+    font-size: 26px;
+    font-weight: bold;
+    background: linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5);
+    -webkit-background-clip: text;
+    color: transparent;
+    margin-bottom: 15px;
+}
+
+button {
+    background: #d62976;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 10px;
+    color: white;
+    font-size: 18px;
+}
+button:hover { opacity: 0.8; }
+
+#errorBox {
+    color: #ff4b4b;
+    margin-top: 8px;
+}
+
+#progressContainer {
+    width: 80%;
+    height: 10px;
+    background: #333;
+    margin: 20px auto 10px auto;
+    border-radius: 5px;
+}
+
+#progressBar {
+    height: 100%;
+    width: 0%;
+    background: #d62976;
+    border-radius: 5px;
+}
+
+/* STYLISH LINK */
+#madeBy {
+    margin-top: 12px;
+    display: inline-block;
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    font-family: "Poppins", sans-serif;
+    color: #ff66cc;
+    text-shadow: 0 0 8px #ff0099;
+    text-decoration: none;
+}
+#madeBy:hover {
+    transform: scale(1.05);
+    color: #ff99dd;
+}
+
+/* ASCII OUTPUT */
+#ascii {
+    margin-top: 15px;
+    text-align: center; /* centered ASCII */
+    overflow-wrap: break-word;
+    font-family: monospace;
+    font-size: 6px;
+    line-height: 6px;
+    padding: 15px;
+}
+
+/* UPDATED: video matches ASCII width */
+#video {
+    width: auto;
+    max-width: 100%;
+    display: block;
+    margin: 15px auto;
+    border-radius: 12px;
+    border: 2px solid #d62976;
+}
+
+@media (max-width: 600px) {
+    #ascii {
+        font-size: 4px;
+        line-height: 4px;
+    }
+}
